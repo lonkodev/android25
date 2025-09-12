@@ -1,0 +1,66 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:id="@+id/vista2_root"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:padding="20dp"
+    android:orientation="vertical">
+
+    <TextView
+        android:id="@+id/tvTituloV2"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Vista 2 · Tabla de datos"
+        android:textStyle="bold"
+        android:textSize="18sp" />
+
+    <ScrollView
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_weight="1"
+        android:layout_marginTop="12dp">
+
+        <TableLayout
+            android:id="@+id/tableLayout"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:stretchColumns="*">
+
+            <!-- Encabezado -->
+            <TableRow
+                android:background="#EEEEEE"
+                android:padding="8dp">
+                <TextView
+                    android:text="ID"
+                    android:textStyle="bold"/>
+                <TextView
+                    android:text="Nombre"
+                    android:textStyle="bold"/>
+                <TextView
+                    android:text="Estado"
+                    android:textStyle="bold"/>
+            </TableRow>
+
+            <!-- Filas de datos -->
+
+            <TableRow android:padding="8dp">
+                <TextView android:text="1"/>
+                <TextView android:text="Elemento A"/>
+                <TextView android:text="OK"/>
+            </TableRow>
+
+            <TableRow android:padding="8dp">
+                <TextView android:text="2"/>
+                <TextView android:text="Elemento B"/>
+                <TextView android:text="Pend."/>
+            </TableRow>
+
+        </TableLayout>
+    </ScrollView>
+
+    <Button
+        android:id="@+id/btnAgregarFila"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Agregar fila"/>
+</LinearLayout>
